@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "image": "/img/burger-1.png",
+        "name": "Regular beef burger",
+        "price": 42.00
+    },
+    {
+        "id": 2,
+        "image": "/img/burger-2.png",
+        "name": "Regular beef burger",
+        "price": 42.00
+    },
+    {
+        "id": 3,
+        "image": "/img/burger-3.png",
+        "name": "Regular beef burger",
+        "price": 42.00
+    },
+    {
+        "id": 4,
+        "image": "/img/burger-4.png",
+        "name": "Regular beef burger",
+        "price": 42.00
+    },
+    {
+        "id": 5,
+        "image": "/img/burger-5.png",
+        "name": "Regular beef burger",
+        "price": 42.00
+    },
+    {
+        "id": 6,
+        "image": "/img/snack-1.png",
+        "name": "French fries",
+        "price": 42.00
+    },
+    {
+        "id": 7,
+        "image": "/img/snack-2.png",
+        "name": "French fries",
+        "price": 42.00
+    },
+    {
+        "id": 8,
+        "image": "/img/snack-3.png",
+        "name":  "Sandwich",
+        "price": 42.00
+    },
+    {
+        "id": 9,
+        "image": "/img/snack-4.png",
+        "name": "Salted pringles",
+        "price": 42.00
+    },
+    {
+        "id": 10,
+        "image": "/img/snack-5.png",
+        "name": "Regular beef burger",
+        "price": 42.00
+    },
+    {
+        "id": 11,
+        "image": "/img/snack-6.png",
+        "name": "Pop-corn",
+        "price": 42.00
+    },
+    {
+        "id": 12,
+        "image": "/img/beverage-1.png",
+        "name": "Smoothie",
+        "price": 42.00
+    },
+    {
+        "id": 13,
+        "image": "/img/beverage-2.png",
+        "name": "Smoothie",
+        "price": 42.00
+    },
+    {
+        "id": 14,
+        "image": "/img/beverage-3.png",
+        "name": "Smoothie",
+        "price": 42.00
+    },
+    {
+        "id": 15,
+        "image": "/img/beverage-4.png",
+        "name": "Smoothie",
+        "price": 42.00
+    },
+    {
+        "id": 16,
+        "image": "/img/beverage-5.png",
+        "name": "Smoothie",
+        "price": 42.00
+    }
+]

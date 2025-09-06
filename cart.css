@@ -1,0 +1,15 @@
+.listcart .item{
+    grid-template-columns: 70px 150px 50px 1fr;
+}
+
+.listcart .item:nth-child(even){
+    background-color: #eee1;
+}
+
+.listcart{
+    overflow: auto;
+}
+
+.listcart::-webkit-scrollbar{
+    width: 0;
+}
